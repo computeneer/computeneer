@@ -21,9 +21,6 @@ I like understanding how things work under the hood, experimenting with differen
 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=computeneer&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=computeneer&layout=compact&theme=tokyonight&hide_border=true" />
-</p><p align="center">
   <img src="https://streak-stats.demolab.com?user=computeneer&theme=tokyonight&hide_border=true" />
 </p>---
 
