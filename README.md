@@ -12,38 +12,20 @@ I like understanding how things work under the hood, experimenting with differen
 
 🛠️ Tech Stack
 
-Backend
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,ts,react,vue,nextjs,tailwind" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,rabbitmq,docker,aws,git,linux" />
+</p>---
 
-- C# / .NET
-- Node.js / Express.js
-- RESTful APIs
-- Entity Framework Core
-- Redis
-- RabbitMQ
+📊 GitHub Statistics
 
-Frontend
-
-- TypeScript / JavaScript
-- React
-- Vue.js
-- Next.js
-- Tailwind CSS
-
-Databases
-
-- Microsoft SQL Server
-- PostgreSQL
-- MongoDB
-
-Tools & Technologies
-
-- Git
-- Docker
-- Linux
-- AWS
-- CI/CD
-
----
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=computeneer&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=computeneer&layout=compact&theme=tokyonight&hide_border=true" />
+</p><p align="center">
+  <img src="https://streak-stats.demolab.com?user=computeneer&theme=tokyonight&hide_border=true" />
+</p>---
 
 🧠 Currently Exploring
 
@@ -65,4 +47,8 @@ Whether it's developing an application, designing a game mechanic, or building a
 
 🤝 Let's Connect
 
-I'm always open to interesting projects, technical discussions, and opportunities to learn something new.
+<p align="center">
+  <a href="https://github.com/computeneer">
+    <img src="https://img.shields.io/badge/GitHub-computeneer-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
